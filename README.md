@@ -31,14 +31,14 @@ The training script expects a directory named models to save the trained files.
 
 Training the Models
 The model-train.py script handles data preprocessing (cleaning, tokenization, lemmatization, stop word removal, and spell correction) and trains the three models. It also performs TF-IDF vectorization.
-1.	Run the training script:
+1.	Run the training script: 
 ⦁	python model-train.py
 
 1.	Output: Upon successful completion, this script will save the following files into the newly created models/ directory:
-⦁	vectorizer.pkl (TF-IDF Vectorizer)
-⦁	lr_model.pkl (Logistic Regression Model)
-⦁	rf_model.pkl (Random Forest Model)
-⦁	xgb_model.pkl (XGBoost Model)
+⦁	vectorizer.pkl (TF-IDF Vectorizer)  
+⦁	lr_model.pkl (Logistic Regression Model)  
+⦁	rf_model.pkl (Random Forest Model)  
+⦁	xgb_model.pkl (XGBoost Model)  
 
 
 Running the Application
@@ -48,18 +48,18 @@ python app.py
 
 
 Usage:
-A GUI window will open.
-Enter the text you want to classify into the text box.
-Select your preferred AI Model (Logistic Regression, Random Forest, or XGBoost).
-Click the "Classify" button.
-The classification result (Hate Speech, Offensive Language, or Neither) will be displayed below.
-Data and Classification Classes
+A GUI window will open.  
+Enter the text you want to classify into the text box.  
+Select your preferred AI Model (Logistic Regression, Random Forest, or XGBoost).  
+Click the "Classify" button.  
+The classification result (Hate Speech, Offensive Language, or Neither) will be displayed below.  
+Data and Classification Classes  
 The system is trained on data classified into the following three categories, which correspond to the model's output:
 
-0 - Hate Speech
-Text containing explicit hate or threats against a group.
-1 - Offensive Language
-Text containing profanity, insults, or general offense.
+0 - Hate Speech  
+Text containing explicit hate or threats against a group.  
+1 - Offensive Language  
+Text containing profanity, insults, or general offense.  
 2 - Neither
-Text that is neither hate speech nor offensive language.
+Text that is neither hate speech nor offensive language.  
 
